@@ -10,6 +10,8 @@ CRTs need high voltage to operate. This page collects ideas and information on h
 # Power supply chips
 [LT8304](https://www.analog.com/media/en/technical-documentation/data-sheets/8304fa.pdf) - Flyback controller/driver with no feedback network required
 
+Custom MCU based solution
+
 # Transformers
 [Wurth FLEX-HV transformers](https://www.we-online.com/catalog/en/WE-FLEXHV)
 
