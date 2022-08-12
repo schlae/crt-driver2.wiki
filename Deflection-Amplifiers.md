@@ -1,6 +1,8 @@
 # Requirements
 Bandwidth 1MHz?
+
 Slewrate 100v/uS? 
+
 +400/-400V amplitude? 
 
 # Ideas
