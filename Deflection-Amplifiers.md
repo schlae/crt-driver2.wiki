@@ -7,5 +7,7 @@ Slewrate 100v/uS?
 
 # Ideas
 Art of Electronics High Voltage High Bandwidth design
+
 Cascode from crt-driver
+
 Differential op-amp instead of long tail pair 
