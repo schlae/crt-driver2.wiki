@@ -18,11 +18,17 @@ Electrostatic CRTs need high voltage to operate. This page collects ideas and in
 # Power supply chips
 [LT8304](https://www.analog.com/media/en/technical-documentation/data-sheets/8304fa.pdf) - Flyback controller/driver with no feedback network required
 
-Custom MCU based solution (can be hard to develop since driver transistors can get stuck on during debugging).
-
 [XL6008](https://datasheet.lcsc.com/lcsc/1809200019_XLSEMI-XL6008E1_C73012.pdf) - very simple but 400KHz frequency may be too high.
 
 MC34064 - Commonly cloned, lots of inventory, but the driver's high saturation voltage makes it less efficient.
+
+## Controller plus separate switch
+
+Custom MCU based solution (can be hard to develop since driver transistors can get stuck on during debugging). Subject to part shortage.
+
+UC3842 - Readily available controller. Somewhat high current limit voltage threshold.
+
+TL494 - see [TI app note](https://www.ti.com/lit/an/slva666/slva666.pdf) for ideas.
 
 # Transformers
 [Wurth FLEX-HV transformers](https://www.we-online.com/catalog/en/WE-FLEXHV)
