@@ -20,6 +20,8 @@ Electrostatic CRTs need high voltage to operate. This page collects ideas and in
 
 Custom MCU based solution (can be hard to develop since driver transistors can get stuck on during debugging).
 
+[XL6008](https://datasheet.lcsc.com/lcsc/1809200019_XLSEMI-XL6008E1_C73012.pdf) - very simple but 400KHz frequency may be too high.
+
 # Transformers
 [Wurth FLEX-HV transformers](https://www.we-online.com/catalog/en/WE-FLEXHV)
 
