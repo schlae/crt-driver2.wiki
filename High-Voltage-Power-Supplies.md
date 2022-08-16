@@ -1,4 +1,12 @@
-CRTs need high voltage to operate. This page collects ideas and information on how to design such a power supply.
+Electrostatic CRTs need high voltage to operate. This page collects ideas and information on how to design such a power supply.
+
+# Specifications
+
+* Maximum output power: 2W.
+* Output voltage: 700V to 2000V. Nominal 1000V will handle lots of small electrostatic tubes.
+* Output current: Up to 1mA to support larger 5" round CRTs.
+* Input voltage: 12VDC (maybe 5V?)
+* Estimated input current required: < 0.6A at 5V.
 
 # Ideas
 
@@ -10,7 +18,7 @@ CRTs need high voltage to operate. This page collects ideas and information on h
 # Power supply chips
 [LT8304](https://www.analog.com/media/en/technical-documentation/data-sheets/8304fa.pdf) - Flyback controller/driver with no feedback network required
 
-Custom MCU based solution
+Custom MCU based solution (can be hard to develop since driver transistors can get stuck on during debugging).
 
 # Transformers
 [Wurth FLEX-HV transformers](https://www.we-online.com/catalog/en/WE-FLEXHV)
