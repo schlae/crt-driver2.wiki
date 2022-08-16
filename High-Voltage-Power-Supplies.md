@@ -26,7 +26,7 @@ MC34063 - Cheap, commonly cloned, lots of inventory, but the driver's high satur
 
 Custom MCU based solution (can be hard to develop since driver transistors can get stuck on during debugging). Subject to part shortage.
 
-UC3842 - Cheap, readily available controller. Somewhat high current limit voltage threshold. [TI app note](https://www.ti.com/lit/an/slua143/slua143.pdf). 
+UC3843 - Cheap, readily available controller. Somewhat high current limit voltage threshold. [TI app note](https://www.ti.com/lit/an/slua143/slua143.pdf). UC3842 has a higher UVLO (16V).
 
 TL494 - Cheap, readily available controller. see [TI app note](https://www.ti.com/lit/an/slva666/slva666.pdf) for ideas. Needs quite a few external parts in a typical design.
 
