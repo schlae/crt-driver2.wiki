@@ -20,7 +20,7 @@ Electrostatic CRTs need high voltage to operate. This page collects ideas and in
 
 [XL6008](https://datasheet.lcsc.com/lcsc/1809200019_XLSEMI-XL6008E1_C73012.pdf) - very simple but 400KHz frequency may be too high.
 
-MC34064 - Commonly cloned, lots of inventory, but the driver's high saturation voltage makes it less efficient.
+MC34063 - Commonly cloned, lots of inventory, but the driver's high saturation voltage makes it less efficient.
 
 ## Controller plus separate switch
 
