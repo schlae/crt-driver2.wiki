@@ -16,5 +16,5 @@ Entire 2nd flyback transformer? Expensive but easy off the shelf components. Sta
 
 # Transfomers
 
-For an isolated forward converter topology: [Wurth 750315371](https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/750315371/5799562) or similar.
+For an isolated forward converter topology: [Wurth 750315371](https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/750315371/5799562), [Wurth 750316028](https://www.we-online.com/katalog/datasheet/750316028.pdf) or similar.
 
