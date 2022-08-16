@@ -8,7 +8,7 @@ Cathode ray tubes require a (typically 6.3V) filament supply.
 
 # Ideas
 
-Could use push-pull converter topology with toroidal transformer. This could easily be wound by hand. Chips include the [SN6505B](https://www.ti.com/lit/ds/symlink/sn6505b.pdf?ts=1660543752174&ref_url=https%253A%252F%252Fwww.ti.com%252Fproduct%252FSN6505B). No stock, but a discrete design shouldn't be too difficult.
+Could use push-pull converter topology with toroidal transformer. This could easily be wound by hand. Chips include the [SN6505B](https://www.ti.com/lit/ds/symlink/sn6505b.pdf?ts=1660543752174&ref_url=https%253A%252F%252Fwww.ti.com%252Fproduct%252FSN6505B). No stock, but a discrete design shouldn't be too difficult. Another is the [LT1533](https://www.analog.com/media/en/technical-documentation/data-sheets/1533f.pdf). Unfortunately nobody seems to have stock of any push-pull converter chips.
 
 Integrated 2nd winding into a Flyback to ~8V, then use a LM317 or like to do the final voltage?
 
