@@ -2,16 +2,19 @@ Cathode ray tubes require a (typically 6.3V) filament supply.
 
 # Requirements
 
-1. >1KV isolation voltage when the cathode is driven to a high negative voltage
+1. At least 2KV isolation voltage when the cathode is driven to a high negative voltage
 2. 6.3V AC or DC
 3. 0.6A output current (typical)
 
 # Ideas
 
-Could use forward converter topology with toroidal transformer.
+Could use forward converter topology with toroidal transformer. This could easily be wound by hand. Chips include the [SN6505B](https://www.ti.com/lit/ds/symlink/sn6505b.pdf?ts=1660543752174&ref_url=https%253A%252F%252Fwww.ti.com%252Fproduct%252FSN6505B). No stock, but a discrete design shouldn't be too difficult.
 
 Integrated 2nd winding into a Flyback to ~8V, then use a LM317 or like to do the final voltage?
 
 Entire 2nd flyback transformer? Expensive but easy off the shelf components. Standard 12V->12V design would be fine with a modified duty cycle.
 
+# Transfomers
+
+For an isolated forward converter topology: [Wurth 750315371](https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/750315371/5799562) or similar.
 
