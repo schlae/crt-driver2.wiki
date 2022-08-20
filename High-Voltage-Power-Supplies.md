@@ -36,3 +36,6 @@ TL494 - Cheap, readily available controller. see [TI app note](https://www.ti.co
 [Wurth WE-FB transformers](https://www.we-online.com/catalog/en/WE-FB)
 
 [Sumida 13324-T087, for LT8304](https://media.digikey.com/pdf/Data%20Sheets/Sumida%20PDFs/13324-T087_Spec.pdf)
+
+# Notes on UC3843
+Simulation model, UCC28C43_trans_unencrypted.lib, must be modified to be used in LTSPICE. In all 4 instances of .MODEL Sxxxx statements, replace VSWITCH with SW.
