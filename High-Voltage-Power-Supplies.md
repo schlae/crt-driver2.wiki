@@ -16,7 +16,7 @@ Electrostatic CRTs need high voltage to operate. This page collects ideas and in
 * Boost converter into a Forward - odd approach but may allow use of off the shelf components and straight off the transformer. 24:1 easily attainable, so ~42V into the primary would work. 
 
 # Power supply chips
-[LT8304](https://www.analog.com/media/en/technical-documentation/data-sheets/8304fa.pdf) - Flyback controller/driver with no feedback network required. Extremely expensive.
+[LT8304](https://www.analog.com/media/en/technical-documentation/data-sheets/8304fa.pdf) - Flyback controller/driver with no feedback network required. Extremely expensive. Example application note [here](https://www.analog.com/en/technical-articles/1000-v-output-no-opto-isolated-flyback-converter.html) is close to what we want to do.
 
 [XL6008](https://datasheet.lcsc.com/lcsc/1809200019_XLSEMI-XL6008E1_C73012.pdf) - very simple but 400KHz frequency may be too high.
 
