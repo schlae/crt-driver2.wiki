@@ -14,6 +14,10 @@ Integrated 2nd winding into a Flyback to ~8V, then use a LM317 or like to do the
 
 Entire 2nd flyback transformer? Expensive but easy off the shelf components. Standard 12V->12V design would be fine with a modified duty cycle.
 
+# Driver ICs
+
+LT3803 - Rather cheap flyback converter, currently available. Low BOM count, but external FET required.
+
 # Transfomers
 
 For an isolated push-pull converter topology: [Wurth 750315371](https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/750315371/5799562), [Wurth 750316028](https://www.we-online.com/katalog/datasheet/750316028.pdf) or similar.
