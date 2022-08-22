@@ -12,6 +12,8 @@ Could use push-pull converter topology with toroidal transformer. This could eas
 
 Integrated 2nd winding into a Flyback to ~8V, then use a LM317 or like to do the final voltage?
 
+Flyback transformers: Wurth Electronik 750370040, currently in-stock.
+
 Entire 2nd flyback transformer? Expensive but easy off the shelf components. Standard 12V->12V design would be fine with a modified duty cycle.
 
 # Driver ICs
