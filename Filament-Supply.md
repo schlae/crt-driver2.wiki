@@ -16,7 +16,9 @@ Entire 2nd flyback transformer? Expensive but easy off the shelf components. Sta
 
 # Driver ICs
 
-LT3803 - Rather cheap flyback converter, currently available. Low BOM count, but external FET required.
+LT3803 - Rather cheap flyback converter, currently available. Low BOM count, but external FET required. Would require an aux winding transformer for feedback.
+
+LT8304 - Expensive no-opto flyback. Would not require an aux winding flyback transformer.
 
 # Transfomers
 
